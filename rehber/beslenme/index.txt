@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
-c:"/_next/static/chunks/2_pbdij-e6f0r.js"
+c:"/_next/static/chunks/2sto6nwq8-phe.js"
 d:"/_next/static/chunks/3xrf-o45w_m4y.js"
 e:"/_next/static/chunks/1g21gmv3f_wru.js"
 f:I[68027,["$c","$d","$e"],"default",1]
-:HL["/_next/static/chunks/05b2pyo5sc-a4.css","style"]
+:HL["/_next/static/chunks/04_hf5lbrtnr4.css","style"]
 :HL["/_next/static/media/1d0bb6ba8433fca1-s.p.2zyohmvb-ks7f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/65341aea9fb91af5-s.p.1dqa_6e_ad4sj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/6e74c70e8d776c42-s.p.0iqen1t80zg64.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -14,7 +14,7 @@ f:I[68027,["$c","$d","$e"],"default",1]
 9:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$La","p":false,"v":null}}]]
 7:[["children",{"s":{"n":"slug","t":"d","k":"beslenme","s":[]},"h":512,"d":{"r":"$L8","p":false,"v":"$6"},"c":"$Q9"}]]
 4:[["children",{"s":"rehber","h":512,"d":{"r":"$L5","p":false,"v":"$6"},"c":"$Q7"}]]
-0:{"P":null,"c":["","rehber","beslenme",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/05b2pyo5sc-a4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2_pbdij-e6f0r.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3xrf-o45w_m4y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/1g21gmv3f_wru.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"tr","className":"ojezMa_variable Uma5fa_variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":"$Lb","p":false,"v":null}},"m":"$undefined","G":["$f",["$L10"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"GDwWqlBW-iE9eALPlRqqk"}
+0:{"P":null,"c":["","rehber","beslenme",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/04_hf5lbrtnr4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2sto6nwq8-phe.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3xrf-o45w_m4y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/1g21gmv3f_wru.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"tr","className":"ojezMa_variable Uma5fa_variable","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3"]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":"$Lb","p":false,"v":null}},"m":"$undefined","G":["$f",["$L10"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"1VTqXBmotvnVByiudYy1O"}
 11:I[20032,["$c","$d","$e"],"default"]
 12:I[88823,["$c","$d","$e"],"default"]
 13:I[19753,["$c","$d","$e"],"default"]
@@ -33,11 +33,11 @@ f:I[68027,["$c","$d","$e"],"default",1]
 8:["$","$1","c",{"children":[null,["$","$L15",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L16",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 a:["$","$1","c",{"children":["$L1c",null,["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
 b:["$","$1","h",{"children":[null,["$","$L21",null,{"children":"$L22"}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L25"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-10:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/05b2pyo5sc-a4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+10:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/04_hf5lbrtnr4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 26:I[94227,["$c","$d","$e"],"default"]
 27:I[11015,["$c","$d","$e"],"default"]
 6:C
-18:["$","p",null,{"children":"Son güncelleme: 10 Aralık 2026"}]
+18:["$","p",null,{"children":"Son güncelleme: 21 Aralık 2026"}]
 19:["$","p",null,{"children":["Sorumlu: Dyt. Yusuf Çaydaşı –"," ",["$","a",null,{"href":"mailto:diyetisyen.yusufcaydasi@gmail.com","className":"link-line","children":"diyetisyen.yusufcaydasi@gmail.com"}]]}]
 1a:["$","nav",null,{"aria-label":"Yasal bağlantılar","className":"mx-auto mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-cream/45","children":[["$","$L17",null,{"href":"/kvkk","className":"link-line hover:text-cream/80","children":"KVKK"}],["$","$L17",null,{"href":"/gizlilik","className":"link-line hover:text-cream/80","children":"Gizlilik"}],["$","$L17",null,{"href":"/cerez","className":"link-line hover:text-cream/80","children":"Çerezler"}],["$","$L26",null,{"className":"link-line uppercase tracking-[0.14em] hover:text-cream/80"}]]}]
 1b:["$","$L27",null,{}]
